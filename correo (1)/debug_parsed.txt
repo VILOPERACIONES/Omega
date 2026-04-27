@@ -1,0 +1,7 @@
+Array
+(
+    [name] => Sarah
+    [email] => sarahriveroll.stj@gmail.com
+    [phone] =>  
+    [tipoLocal] => 
+)

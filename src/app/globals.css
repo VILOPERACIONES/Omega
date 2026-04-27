@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+.swiper-slide {
+    flex-shrink: 0;
+    width: auto !important;
+    height: 100%;
+    position: relative;
+    transition-property: transform;
+    display: flex !important;
+    justify-content: center !important;
+}
+
+.swiper-pagination {
+    display: none !important;
+}
+
+.swiper-slide .swiper-slide-overlay {
+  background: radial-gradient(50% 85% at 50% 50%, rgba(255, 254, 253, 0) 38.92%, rgba(255, 254, 253, 0.133) 58%, #FFFFFF 100%);
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.swiper-slide.swiper-slide-active .swiper-slide-overlay  {
+  opacity: 0;
+}
+
+
+.hero-container,
+.hero-line,
+.hero-img,
+.cube,
+.cube-xl,
+.img-navbar,
+.nav-link,
+.buttom {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Opcional: Prevenir layout shift durante la carga */
+.hero-container {
+  min-height: 745px;
+}
+
+@media (min-width: 640px) {
+  .hero-container {
+    min-height: 90dvh;
+  }
+}
+
+@media (min-width: 1440px) {
+  .hero-container {
+    min-height: 92dvh;
+  }
+}
